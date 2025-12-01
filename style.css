@@ -1,0 +1,52 @@
+.nav {
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.porchelvan {
+    margin-top: 5px;
+    padding: 60px 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.navbar-brand {
+    font-size: xx-large;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.porchelvan {
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.point {
+    font-family: cursive;
+    font-size: small;
+}
+
+section {
+    ;
+}
+
+footer {
+    text-align: center;
+    padding-bottom: 20px 10px;
+}
+
+.btn-talk {
+    background: #00c3ff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+button{
+     background: #00c3ff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+
+}
